@@ -1,4 +1,7 @@
+## GitHub Repository
+This repository contains my complete solution for the assignment.
 # Inventory Management System - Assignment
+
 
 ## Overview
 This assignment demonstrates solutions for:
